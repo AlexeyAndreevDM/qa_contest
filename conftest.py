@@ -7,7 +7,7 @@ from typing import Any
 
 import pytest
 
-from tests.api_client import ApiClient
+from api_client import ApiClient
 
 
 @pytest.fixture(scope="session")

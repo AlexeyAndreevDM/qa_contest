@@ -12,9 +12,9 @@
 
 ## Структура
 
-- `tests/api_client.py` — клиент для API
-- `tests/conftest.py` — фикстуры и генерация тестовых данных
-- `tests/test_items_api.py` — автотесты
+- `api_client.py` — клиент для API
+- `conftest.py` — фикстуры и генерация тестовых данных
+- `test_items_api.py` — автотесты
 - `TESTCASES.md` — ручные тест-кейсы
 - `BUGS.md` — баг-репорты
 
